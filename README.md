@@ -193,3 +193,14 @@ user-facing documentation; behaviour changes should update the relevant page the
 ## License
 
 [MIT](LICENSE.txt)
+
+## Dagio Surface development
+
+This Dagio fork is an upstream maintenance owner for capability-based RPC.
+It is not a required checkout for normal Surface Desktop development. Core's selected
+package versions and archive integrities determine the running code; cloning this fork
+does not activate a different runtime.
+
+Use the [Desktop developer guide](https://github.com/Dagio-ai/dagio-surface-desktop/blob/development/docs/development.md) for the minimum setup.
+The upstream build instructions, contribution rules and licences above remain applicable
+when working on this fork.
